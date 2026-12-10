@@ -11,6 +11,10 @@ from .handoff import handoff
 from .fingerprint import fingerprint
 from .retry import retry
 
+from .offers import Catalog
+from .prefixes import Prefix
+from .range_session import adaptive_reconcile, Reconciliation
+
 __all__ = [
     'Layout',
     'encode',
@@ -22,4 +26,8 @@ __all__ = [
     'handoff',
     'fingerprint',
     'retry',
+    'Catalog',
+    'Prefix',
+    'adaptive_reconcile',
+    'Reconciliation',
 ]

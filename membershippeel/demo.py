@@ -1,3 +1,9 @@
+from .advanced_demo import (
+    resolve_sketch_patch,
+    exact_leaf_disclosure,
+    halt_incomplete_patch,
+    reconcile_digest_only,
+)
 from .balance import balance
 from .difference import difference
 from .encoding import encode
@@ -51,6 +57,11 @@ def size():
 
 
 WORKFLOWS = {
+    'resolve_sketch_patch': resolve_sketch_patch,
+    'exact_leaf_disclosure': exact_leaf_disclosure,
+    'halt_incomplete_patch': halt_incomplete_patch,
+    'reconcile_digest_only': reconcile_digest_only,
+
     'subtract': subtract,
     'peel': peel,
     'failure': failure,

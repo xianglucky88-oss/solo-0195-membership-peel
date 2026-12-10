@@ -31,6 +31,22 @@
     {
       "workflow_id": "size",
       "command": "python3 -m membershippeel.demo size"
+    },
+    {
+      "workflow_id": "resolve_sketch_patch",
+      "command": "python3 -m membershippeel.demo resolve_sketch_patch"
+    },
+    {
+      "workflow_id": "exact_leaf_disclosure",
+      "command": "python3 -m membershippeel.demo exact_leaf_disclosure"
+    },
+    {
+      "workflow_id": "halt_incomplete_patch",
+      "command": "python3 -m membershippeel.demo halt_incomplete_patch"
+    },
+    {
+      "workflow_id": "reconcile_digest_only",
+      "command": "python3 -m membershippeel.demo reconcile_digest_only"
     }
   ]
 }

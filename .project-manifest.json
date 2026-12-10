@@ -241,6 +241,32 @@
       "entries": [
         "verify"
       ]
+    },
+    {
+      "id": "offers",
+      "path": "membershippeel/offers.py",
+      "responsibility": "提供端点样本、分区摘要和草图报价",
+      "entries": [
+        "Offer",
+        "Catalog"
+      ]
+    },
+    {
+      "id": "prefixes",
+      "path": "membershippeel/prefixes.py",
+      "responsibility": "根据规范哈希定义前缀切分与子范围",
+      "entries": [
+        "Prefix"
+      ]
+    },
+    {
+      "id": "range_session",
+      "path": "membershippeel/range_session.py",
+      "responsibility": "在探测与披露预算下调度对账并核对摘要",
+      "entries": [
+        "Reconciliation",
+        "adaptive_reconcile"
+      ]
     }
   ],
   "workflows": [
@@ -258,14 +284,12 @@
       "module_ids": [
         "addresses",
         "balance",
-        "cell",
         "change",
         "checksum",
         "difference",
         "encoding",
         "hashing",
         "identifiers",
-        "setup",
         "table",
         "telemetry"
       ]
@@ -295,8 +319,6 @@
         "queue",
         "reconcile",
         "residual",
-        "result",
-        "setup",
         "table"
       ]
     },
@@ -328,7 +350,6 @@
         "residual",
         "resilience",
         "result",
-        "setup",
         "table",
         "verification"
       ]
@@ -362,7 +383,6 @@
         "reconcile",
         "residual",
         "result",
-        "setup",
         "sharded",
         "table",
         "verification"
@@ -397,7 +417,6 @@
         "reconcile",
         "residual",
         "result",
-        "setup",
         "table"
       ]
     },
@@ -435,6 +454,130 @@
         "trials",
         "verification"
       ]
+    },
+    {
+      "id": "resolve_sketch_patch",
+      "name": "用探测草图生成并验证差集",
+      "entry": "membershippeel.advanced_demo:resolve_sketch_patch",
+      "success": "用探测草图生成并验证差集",
+      "failure": "未经全局验真的局部剥离可能遗漏残核",
+      "verification": "python3 -m membershippeel.demo resolve_sketch_patch",
+      "steps": [
+        "比较根摘要",
+        "分区剥离",
+        "对账验真"
+      ],
+      "module_ids": [
+        "addresses",
+        "cell",
+        "change",
+        "checksum",
+        "decode",
+        "difference",
+        "encoding",
+        "exact",
+        "fingerprint",
+        "handoff",
+        "hashing",
+        "identifiers",
+        "offers",
+        "patch",
+        "prefixes",
+        "purity",
+        "queue",
+        "range_session",
+        "residual",
+        "result",
+        "setup",
+        "table",
+        "verification"
+      ]
+    },
+    {
+      "id": "exact_leaf_disclosure",
+      "name": "有披露上限的精确叶对账",
+      "entry": "membershippeel.advanced_demo:exact_leaf_disclosure",
+      "success": "有披露上限的精确叶对账",
+      "failure": "跳过精确回退计数会泄露超出预算的原始 ID",
+      "verification": "python3 -m membershippeel.demo exact_leaf_disclosure",
+      "steps": [
+        "探测失败",
+        "判断叶成本",
+        "精确核对"
+      ],
+      "module_ids": [
+        "addresses",
+        "cell",
+        "change",
+        "checksum",
+        "decode",
+        "difference",
+        "encoding",
+        "exact",
+        "fingerprint",
+        "handoff",
+        "hashing",
+        "identifiers",
+        "offers",
+        "patch",
+        "prefixes",
+        "purity",
+        "queue",
+        "range_session",
+        "residual",
+        "result",
+        "setup",
+        "table",
+        "verification"
+      ]
+    },
+    {
+      "id": "halt_incomplete_patch",
+      "name": "耗尽探测配额时拒绝发布不完整差异",
+      "entry": "membershippeel.advanced_demo:halt_incomplete_patch",
+      "success": "耗尽探测配额时拒绝发布不完整差异",
+      "failure": "局部成功的范围不能掩盖未核对前缀",
+      "verification": "python3 -m membershippeel.demo halt_incomplete_patch",
+      "steps": [
+        "剥离或拆分",
+        "预算耗尽",
+        "标明未完结范围"
+      ],
+      "module_ids": [
+        "fingerprint",
+        "hashing",
+        "identifiers",
+        "offers",
+        "prefixes",
+        "range_session",
+        "setup"
+      ]
+    },
+    {
+      "id": "reconcile_digest_only",
+      "name": "摘要相等时跳过集合披露",
+      "entry": "membershippeel.advanced_demo:reconcile_digest_only",
+      "success": "摘要相等时跳过集合披露",
+      "failure": "该分支依赖两端认出的同一盐和同一规范化集合",
+      "verification": "python3 -m membershippeel.demo reconcile_digest_only",
+      "steps": [
+        "取得摘要",
+        "比较根",
+        "返回空修补"
+      ],
+      "module_ids": [
+        "exact",
+        "fingerprint",
+        "handoff",
+        "identifiers",
+        "offers",
+        "patch",
+        "prefixes",
+        "range_session",
+        "result",
+        "setup",
+        "verification"
+      ]
     }
   ],
   "complexity": {
@@ -444,7 +587,11 @@
       "报告未剥残留而禁止接受部分差异",
       "固定桶参数下分区并行重建差异",
       "与原集合的精确差和回执核对",
-      "按种子和容量统计对账成功区间"
+      "按种子和容量统计对账成功区间",
+      "用探测草图生成并验证差集",
+      "有披露上限的精确叶对账",
+      "耗尽探测配额时拒绝发布不完整差异",
+      "摘要相等时跳过集合披露"
     ]
   }
 }

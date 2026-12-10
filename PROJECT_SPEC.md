@@ -36,3 +36,22 @@
 | `membershippeel/telemetry.py` | 实现 `occupancy` 对应的运算。 |
 | `membershippeel/trials.py` | 实现 `trials` 对应的运算。 |
 | `membershippeel/verification.py` | 实现 `verify` 对应的运算。 |
+
+## 可分区的自适应集合对账
+
+协议以稳定哈希划分相同前缀，依次尝试有符号草图剥离、拆分子范围或精确叶回退，再核对根摘要。
+
+独立限制探测、深度和精确披露量。当摘要不能核对时不交付完整差异。
+
+| 已验证工作流 | 行为 |
+| --- | --- |
+| `python3 -m membershippeel.demo resolve_sketch_patch` | 用探测草图生成并验证差集 |
+| `python3 -m membershippeel.demo exact_leaf_disclosure` | 有披露上限的精确叶对账 |
+| `python3 -m membershippeel.demo halt_incomplete_patch` | 耗尽探测配额时拒绝发布不完整差异 |
+| `python3 -m membershippeel.demo reconcile_digest_only` | 摘要相等时跳过集合披露 |
+
+| 模块 | 职责 |
+| --- | --- |
+| `membershippeel/prefixes.py` | 根据规范哈希定义前缀切分与子范围 |
+| `membershippeel/offers.py` | 提供端点样本、分区摘要和草图报价 |
+| `membershippeel/range_session.py` | 在探测与披露预算下调度对账并核对摘要 |

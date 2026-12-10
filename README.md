@@ -32,3 +32,16 @@ assert verify((0, 1, 7), (0, 2, 7), result)
 | `python3 -m membershippeel.demo size` | 按种子和容量统计对账成功区间 |
 
 输入约束及模块索引见 [PROJECT_SPEC.md](PROJECT_SPEC.md)。
+
+## 可分区的自适应集合对账
+
+协议以稳定哈希划分相同前缀，依次尝试有符号草图剥离、拆分子范围或精确叶回退，再核对根摘要。
+
+独立限制探测、深度和精确披露量。当摘要不能核对时不交付完整差异。
+
+| 已验证工作流 | 行为 |
+| --- | --- |
+| `python3 -m membershippeel.demo resolve_sketch_patch` | 用探测草图生成并验证差集 |
+| `python3 -m membershippeel.demo exact_leaf_disclosure` | 有披露上限的精确叶对账 |
+| `python3 -m membershippeel.demo halt_incomplete_patch` | 耗尽探测配额时拒绝发布不完整差异 |
+| `python3 -m membershippeel.demo reconcile_digest_only` | 摘要相等时跳过集合披露 |
