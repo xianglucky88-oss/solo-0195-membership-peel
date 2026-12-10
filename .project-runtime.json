@@ -1,0 +1,36 @@
+{
+  "project_shape": "library",
+  "language": "Python",
+  "runtime": "Python 3.11.2",
+  "source_extensions": [
+    ".py"
+  ],
+  "testing": "deferred",
+  "build_command": "python3 -m compileall -q membershippeel",
+  "workflow_checks": [
+    {
+      "workflow_id": "subtract",
+      "command": "python3 -m membershippeel.demo subtract"
+    },
+    {
+      "workflow_id": "peel",
+      "command": "python3 -m membershippeel.demo peel"
+    },
+    {
+      "workflow_id": "failure",
+      "command": "python3 -m membershippeel.demo failure"
+    },
+    {
+      "workflow_id": "partition",
+      "command": "python3 -m membershippeel.demo partition"
+    },
+    {
+      "workflow_id": "verify",
+      "command": "python3 -m membershippeel.demo verify"
+    },
+    {
+      "workflow_id": "size",
+      "command": "python3 -m membershippeel.demo size"
+    }
+  ]
+}

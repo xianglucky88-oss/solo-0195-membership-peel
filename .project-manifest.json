@@ -1,0 +1,450 @@
+{
+  "name": "solo-0195-membership-peel",
+  "project_shape": "library",
+  "modules": [
+    {
+      "id": "addresses",
+      "path": "membershippeel/addresses.py",
+      "responsibility": "实现 `addresses` 对应的运算。",
+      "entries": [
+        "addresses"
+      ]
+    },
+    {
+      "id": "balance",
+      "path": "membershippeel/balance.py",
+      "responsibility": "实现 `balance` 对应的运算。",
+      "entries": [
+        "balance"
+      ]
+    },
+    {
+      "id": "cell",
+      "path": "membershippeel/cell.py",
+      "responsibility": "实现 `Cell` 对应的运算。",
+      "entries": [
+        "Cell"
+      ]
+    },
+    {
+      "id": "change",
+      "path": "membershippeel/change.py",
+      "responsibility": "实现 `change` 对应的运算。",
+      "entries": [
+        "change"
+      ]
+    },
+    {
+      "id": "checksum",
+      "path": "membershippeel/checksum.py",
+      "responsibility": "实现 `check` 对应的运算。",
+      "entries": [
+        "check"
+      ]
+    },
+    {
+      "id": "decode",
+      "path": "membershippeel/decode.py",
+      "responsibility": "实现 `decode` 对应的运算。",
+      "entries": [
+        "decode"
+      ]
+    },
+    {
+      "id": "difference",
+      "path": "membershippeel/difference.py",
+      "responsibility": "实现 `difference` 对应的运算。",
+      "entries": [
+        "difference"
+      ]
+    },
+    {
+      "id": "encoding",
+      "path": "membershippeel/encoding.py",
+      "responsibility": "实现 `encode` 对应的运算。",
+      "entries": [
+        "encode"
+      ]
+    },
+    {
+      "id": "exact",
+      "path": "membershippeel/exact.py",
+      "responsibility": "实现 `exact` 对应的运算。",
+      "entries": [
+        "exact"
+      ]
+    },
+    {
+      "id": "fingerprint",
+      "path": "membershippeel/fingerprint.py",
+      "responsibility": "实现 `fingerprint` 对应的运算。",
+      "entries": [
+        "fingerprint"
+      ]
+    },
+    {
+      "id": "handoff",
+      "path": "membershippeel/handoff.py",
+      "responsibility": "实现 `handoff` 对应的运算。",
+      "entries": [
+        "handoff"
+      ]
+    },
+    {
+      "id": "hashing",
+      "path": "membershippeel/hashing.py",
+      "responsibility": "实现 `hashed` 对应的运算。",
+      "entries": [
+        "hashed"
+      ]
+    },
+    {
+      "id": "identifiers",
+      "path": "membershippeel/identifiers.py",
+      "responsibility": "实现 `keys` 对应的运算。",
+      "entries": [
+        "keys"
+      ]
+    },
+    {
+      "id": "merge",
+      "path": "membershippeel/merge.py",
+      "responsibility": "实现 `merge` 对应的运算。",
+      "entries": [
+        "merge"
+      ]
+    },
+    {
+      "id": "partition",
+      "path": "membershippeel/partition.py",
+      "responsibility": "实现 `partition` 对应的运算。",
+      "entries": [
+        "partition"
+      ]
+    },
+    {
+      "id": "patch",
+      "path": "membershippeel/patch.py",
+      "responsibility": "实现 `apply_left` 对应的运算。",
+      "entries": [
+        "apply_left"
+      ]
+    },
+    {
+      "id": "purity",
+      "path": "membershippeel/purity.py",
+      "responsibility": "实现 `pure` 对应的运算。",
+      "entries": [
+        "pure"
+      ]
+    },
+    {
+      "id": "queue",
+      "path": "membershippeel/queue.py",
+      "responsibility": "实现 `Queue` 对应的运算。",
+      "entries": [
+        "Queue"
+      ]
+    },
+    {
+      "id": "reconcile",
+      "path": "membershippeel/reconcile.py",
+      "responsibility": "实现 `reconcile` 对应的运算。",
+      "entries": [
+        "reconcile"
+      ]
+    },
+    {
+      "id": "residual",
+      "path": "membershippeel/residual.py",
+      "responsibility": "实现 `residual` 对应的运算。",
+      "entries": [
+        "residual"
+      ]
+    },
+    {
+      "id": "resilience",
+      "path": "membershippeel/resilience.py",
+      "responsibility": "实现 `residual_if_erased` 对应的运算。",
+      "entries": [
+        "residual_if_erased"
+      ]
+    },
+    {
+      "id": "result",
+      "path": "membershippeel/result.py",
+      "responsibility": "实现 `Difference` 对应的运算。",
+      "entries": [
+        "Difference"
+      ]
+    },
+    {
+      "id": "retry",
+      "path": "membershippeel/retry.py",
+      "responsibility": "实现 `retry` 对应的运算。",
+      "entries": [
+        "retry"
+      ]
+    },
+    {
+      "id": "setup",
+      "path": "membershippeel/setup.py",
+      "responsibility": "实现 `Layout` 对应的运算。",
+      "entries": [
+        "Layout"
+      ]
+    },
+    {
+      "id": "sharded",
+      "path": "membershippeel/sharded.py",
+      "responsibility": "实现 `sharded` 对应的运算。",
+      "entries": [
+        "sharded"
+      ]
+    },
+    {
+      "id": "sizing",
+      "path": "membershippeel/sizing.py",
+      "responsibility": "实现 `candidates` 对应的运算。",
+      "entries": [
+        "candidates"
+      ]
+    },
+    {
+      "id": "table",
+      "path": "membershippeel/table.py",
+      "responsibility": "实现 `Sketch` 对应的运算。",
+      "entries": [
+        "Sketch"
+      ]
+    },
+    {
+      "id": "telemetry",
+      "path": "membershippeel/telemetry.py",
+      "responsibility": "实现 `occupancy` 对应的运算。",
+      "entries": [
+        "occupancy"
+      ]
+    },
+    {
+      "id": "trials",
+      "path": "membershippeel/trials.py",
+      "responsibility": "实现 `trials` 对应的运算。",
+      "entries": [
+        "trials"
+      ]
+    },
+    {
+      "id": "verification",
+      "path": "membershippeel/verification.py",
+      "responsibility": "实现 `verify` 对应的运算。",
+      "entries": [
+        "verify"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "subtract",
+      "name": "用相同散列参数相减得到双向差异",
+      "entry": "membershippeel.demo:subtract",
+      "success": "用相同散列参数相减得到双向差异",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m membershippeel.demo subtract",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "addresses",
+        "balance",
+        "cell",
+        "change",
+        "checksum",
+        "difference",
+        "encoding",
+        "hashing",
+        "identifiers",
+        "setup",
+        "table",
+        "telemetry"
+      ]
+    },
+    {
+      "id": "peel",
+      "name": "按单元素桶逐层回收差异 ID",
+      "entry": "membershippeel.demo:peel",
+      "success": "按单元素桶逐层回收差异 ID",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m membershippeel.demo peel",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "addresses",
+        "cell",
+        "change",
+        "checksum",
+        "decode",
+        "difference",
+        "encoding",
+        "hashing",
+        "identifiers",
+        "purity",
+        "queue",
+        "reconcile",
+        "residual",
+        "result",
+        "setup",
+        "table"
+      ]
+    },
+    {
+      "id": "failure",
+      "name": "报告未剥残留而禁止接受部分差异",
+      "entry": "membershippeel.demo:failure",
+      "success": "报告未剥残留而禁止接受部分差异",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m membershippeel.demo failure",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "addresses",
+        "cell",
+        "change",
+        "checksum",
+        "decode",
+        "difference",
+        "encoding",
+        "exact",
+        "hashing",
+        "identifiers",
+        "purity",
+        "queue",
+        "reconcile",
+        "residual",
+        "resilience",
+        "result",
+        "setup",
+        "table",
+        "verification"
+      ]
+    },
+    {
+      "id": "partition",
+      "name": "固定桶参数下分区并行重建差异",
+      "entry": "membershippeel.demo:partition",
+      "success": "固定桶参数下分区并行重建差异",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m membershippeel.demo partition",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "addresses",
+        "cell",
+        "change",
+        "checksum",
+        "decode",
+        "difference",
+        "encoding",
+        "exact",
+        "hashing",
+        "identifiers",
+        "merge",
+        "partition",
+        "purity",
+        "queue",
+        "reconcile",
+        "residual",
+        "result",
+        "setup",
+        "sharded",
+        "table",
+        "verification"
+      ]
+    },
+    {
+      "id": "verify",
+      "name": "与原集合的精确差和回执核对",
+      "entry": "membershippeel.demo:verify",
+      "success": "与原集合的精确差和回执核对",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m membershippeel.demo verify",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "addresses",
+        "cell",
+        "change",
+        "checksum",
+        "decode",
+        "difference",
+        "encoding",
+        "fingerprint",
+        "handoff",
+        "hashing",
+        "identifiers",
+        "patch",
+        "purity",
+        "queue",
+        "reconcile",
+        "residual",
+        "result",
+        "setup",
+        "table"
+      ]
+    },
+    {
+      "id": "size",
+      "name": "按种子和容量统计对账成功区间",
+      "entry": "membershippeel.demo:size",
+      "success": "按种子和容量统计对账成功区间",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m membershippeel.demo size",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "addresses",
+        "cell",
+        "change",
+        "checksum",
+        "decode",
+        "difference",
+        "encoding",
+        "exact",
+        "hashing",
+        "identifiers",
+        "purity",
+        "queue",
+        "reconcile",
+        "residual",
+        "result",
+        "retry",
+        "setup",
+        "sizing",
+        "table",
+        "trials",
+        "verification"
+      ]
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      "用相同散列参数相减得到双向差异",
+      "按单元素桶逐层回收差异 ID",
+      "报告未剥残留而禁止接受部分差异",
+      "固定桶参数下分区并行重建差异",
+      "与原集合的精确差和回执核对",
+      "按种子和容量统计对账成功区间"
+    ]
+  }
+}
